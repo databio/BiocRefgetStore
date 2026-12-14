@@ -3,6 +3,7 @@
 # hubs/refgenie). The pages are the vignettes, rendered with knitr.
 site_name: BiocRefgetStore (R)
 nav:
+  - BiocRefgetStore: README.md
   - Getting started: getting-started.md
   - Refgenie to BSgenome: refgenie-bsgenome.md
   - Benchmark: benchmark.md
