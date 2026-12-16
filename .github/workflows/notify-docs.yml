@@ -11,7 +11,6 @@ on:
     branches: [main]
     paths:
       - 'docs/**'                            # the spoke's docs tree, docs.yml included
-      - 'vignettes/**'                       # inputs to hub-r-vignettes
       - '.github/workflows/notify-docs.yml'  # so a notifier fix proves itself
   workflow_dispatch:
 

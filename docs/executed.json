@@ -1,0 +1,25 @@
+{
+ "image": "bioconductor/bioconductor_docker:RELEASE_3_22",
+ "outputs": {
+  "benchmark.md": {
+   "source": "vignettes/benchmark.Rmd",
+   "blob": "a8e660ee6497453e8aba9fe4bd94bfb5e1565fdd"
+  },
+  "figures/benchmark-benchmark_plot.png": {
+   "source": "vignettes/benchmark.Rmd",
+   "blob": "a8e660ee6497453e8aba9fe4bd94bfb5e1565fdd"
+  },
+  "getting-started.md": {
+   "source": "vignettes/getting-started.Rmd",
+   "blob": "351c7dbead6e5190bf52761954befcbdf396e08e"
+  },
+  "reference.md": {
+   "source": "vignettes/reference.Rmd",
+   "blob": "f4189c8c95768227b929272d6e81aea5e030d312"
+  },
+  "refgenie-bsgenome.md": {
+   "source": "vignettes/refgenie-bsgenome.Rmd",
+   "blob": "ec688cc73f3dfabad3e00095fa33db41b83cfca5"
+  }
+ }
+}

@@ -1,6 +1,7 @@
-# Nav and renderers for this package's docs on
+# Nav and settings for this package's docs on
 # https://docs.refgenie.org/biocrefgetstore/ (built by databio/doc-hubs,
-# hubs/refgenie). The pages are the vignettes, rendered with knitr.
+# hubs/refgenie). Every page but README.md is generated: edit vignettes/*.Rmd,
+# then run doc-hubs' scripts/execute_r_docs.py on this repo and commit docs/.
 site_name: BiocRefgetStore (R)
 nav:
   - BiocRefgetStore: README.md
@@ -8,8 +9,7 @@ nav:
   - Refgenie to BSgenome: refgenie-bsgenome.md
   - Benchmark: benchmark.md
   - Reference: reference.md
-renderers:
-  - hub-r-vignettes:
-      include: [../vignettes/*.Rmd]
-      output_dir: .
-      figures_dir: _assets/vignettes
+r_docs:
+  install: false     # no vignette runs package code, so gtars is not needed
+  articles_dir: .    # keep the pages at the top of docs/, so URLs stay the same
+  reference: false   # reference.Rmd is the hand-written reference
